@@ -5,3 +5,9 @@ body{font-size:16px}.small,.table th,.footer{font-size:14px}.pill{font-size:14px
 .progress-card .bar{margin-top:12px}.progress-actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:18px}.progress-actions button{min-height:44px}.progress-actions span{font-size:15px;line-height:1.6}@media(max-width:600px){.progress-actions{align-items:flex-start;flex-direction:column}.progress-actions button{width:100%}}
 
 .workshop{margin:22px 0;padding:18px;border:1px solid #637ba4;border-radius:10px;background:#16243b}.workshop li{margin:12px 0;line-height:1.7}.expected{border-left:3px solid #b39bff;padding:10px 14px;background:#24324b}.lesson-resources{margin:24px 0;padding:16px;border-top:1px solid #4d5e7e}.lesson-resources li{margin:10px 0}.lesson-resources a{color:#d7c6ff;text-decoration:underline;text-underline-offset:3px}.workshop-confirm{margin-bottom:14px}.workshop-confirm input{width:18px;height:18px;vertical-align:middle}
+
+.lesson-hits{list-style:none;padding:0;margin:0;display:grid;gap:8px}.lesson-hits li{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.note{margin:18px 0}.note textarea{width:100%;padding:12px;border-radius:8px;background:#18223a;border:1px solid #5b6b88;color:#fff;font:inherit;line-height:1.6}
+.review-q{display:grid;gap:10px;border:1px solid #4d5e7e}.review-q legend{padding:0 8px;font-weight:650;line-height:1.6}
+.answer.right{outline:2px solid #5fd39a}.answer.wrong{outline:2px solid #ff8a8a}
+#mark[aria-pressed=true]{border-color:#f2c46b;color:#f2c46b}

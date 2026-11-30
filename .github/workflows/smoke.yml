@@ -17,6 +17,6 @@ jobs:
           node tests/smoke.mjs
           node --check app.js
           node --check model.js
-          node --test tests/model.test.mjs
+          node --test tests/model.test.mjs tests/batch-notes-review.test.mjs
       - name: Test SQL constraints in SQLite
         run: python3 -m unittest discover -s tests -p 'test_*.py' -v

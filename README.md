@@ -26,6 +26,16 @@ Les douze leçons initiales et leurs quiz sont conservés et enrichis. Chaque le
 - Conservation de la clé `warlike-academy-demo-v1` et migration des anciennes progressions.
 - Écriture enregistrée avant confirmation de validation ; détection d’une progression modifiée dans un autre onglet pour éviter son écrasement.
 
+- **Notes personnelles** par leçon (2 000 caractères), enregistrées avec la progression.
+- **Leçons à revoir** : étoile sur une leçon, liste sur le tableau de bord.
+- **Série de jours** et leçons validées sur 7 jours, à partir d’un journal des dates de validation (tenu depuis cette version ; les validations plus anciennes n’ont pas de date).
+- **Révision** : cinq questions tirées au hasard parmi les leçons déjà validées. Le résultat n’est pas enregistré et ne change pas la progression.
+- **Recherche dans les leçons** depuis le catalogue, avec ouverture directe de la leçon.
+- **Temps restant estimé** par parcours et parcours conseillé sur le tableau de bord. Les durées restent indicatives.
+- **Récapitulatif imprimable** de la progression ; ce n’est ni un diplôme ni une certification.
+
+Les sauvegardes antérieures se chargent sans changement : `notes`, `marks` et `log` sont facultatifs.
+
 ## Exécution et validation
 
 Servir la racine par HTTP statique ou Cloudflare Pages, sans compilation. Aucune dépendance distante. `courses.js` contient les cours initiaux ; `enrich-courses.js` les complète ; `game-development-course.js` ajoute le parcours pratique de création de jeux ; `model.js` contrôle les progressions et `app.js` affiche le parcours.
@@ -34,7 +44,7 @@ Servir la racine par HTTP statique ou Cloudflare Pages, sans compilation. Aucune
 node tests/smoke.mjs
 node --check app.js
 node --check model.js
-node --test tests/model.test.mjs
+node --test tests/model.test.mjs tests/batch-notes-review.test.mjs
 python3 -m unittest discover -s tests -p 'test_*.py' -v
 ```
 
