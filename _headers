@@ -1,0 +1,5 @@
+# Academy : tout vient de ce site. 'unsafe-inline' ne concerne que les styles (la barre de progression en écrit) ; les scripts restent limités aux fichiers du site.
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
