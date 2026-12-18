@@ -67,3 +67,7 @@ Les formations de création de jeux s’appuient sur une progression par petits 
 Le premier parcours suit la mission native Trois lanternes : lancement, scène, minuteur, collecte, conditions et export. Chaque leçon présente un objectif, des manipulations dans les menus réels, un résultat attendu, un exemple, deux questions et un défi. La validation exige aussi une confirmation personnelle de réalisation de l’atelier. Cette confirmation n’est pas un test automatique du jeu ouvert dans Engine.
 
 La progression des sept parcours existants conserve ses identifiants et ses index. Les durées sont indicatives. Les critères de rédaction et les références 2D/3D sont décrits dans [la méthode de formation](docs/PEDAGOGIE.md).
+
+## Version et politique de sécurité
+
+Version 0.1.0 (`package.json`). Le site est servi avec la politique de `_headers` : scripts de ce site uniquement, rien d'un autre site. `npm test` lance les tests du modèle et `tests/policy.test.mjs`, qui vérifie que la page respecte cette politique.
